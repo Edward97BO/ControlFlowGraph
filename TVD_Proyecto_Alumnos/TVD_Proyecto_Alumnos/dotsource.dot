@@ -1,0 +1,2 @@
+digraph G {
+"(0) Start" -> "(1) int x = 1;""(1) int x = 1;" -> "(2) int y = 0;""(2) int y = 0;" -> "(3) IF (x > y)""(3) IF (x > y)" -> "(4) WHILE (x > 10)""(4) WHILE (x > 10)" -> "(5) WHILE (y > 10)""(5) WHILE (y > 10)" -> "(6) x++;""(5) WHILE (y > 10)" -> "(4) WHILE (x > 10)""(4) WHILE (x > 10)" -> "(7) int z = x + y;""(6) x++;" -> "(7) int z = x + y;""(3) IF (x > y)" -> "(7) int z = x + y;""(7) int z = x + y;" -> "(8) Stop"}
